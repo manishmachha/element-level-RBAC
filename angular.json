@@ -2,11 +2,12 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": false
   },
   "newProjectRoot": "projects",
   "projects": {
-    "xyz": {
+    "amigo-ground-water-21": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -24,9 +25,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.css"
-            ]
+            "styles": ["src/styles.css","node_modules/bootstrap-icons/font/bootstrap-icons.css"]
           },
           "configurations": {
             "production": {
@@ -56,10 +55,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "xyz:build:production"
+              "buildTarget": "amigo-ground-water-21:build:production"
             },
             "development": {
-              "buildTarget": "xyz:build:development"
+              "buildTarget": "amigo-ground-water-21:build:development"
             }
           },
           "defaultConfiguration": "development"
